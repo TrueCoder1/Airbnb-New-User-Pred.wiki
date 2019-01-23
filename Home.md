@@ -4,11 +4,21 @@ In this problem, we are given a list of users along with their demographics and 
 
 There are 12 possible outcomes of the destination country: 'US', 'FR', 'CA', 'GB', 'ES', 'IT', 'PT', 'NL','DE', 'AU', 'NDF' (no destination found), and 'other'. Please note that 'NDF' is different from 'other' because 'other' means there was a booking, but is to a country not included in the list, while 'NDF' means there wasn't a booking.
 
+# Approach : 
+
 _**Libraries Used**_:
 "gains","e1071","xgboost","tidyverse","ggplot2","mltools","data.table","nnet","caret","FNN","gmodels","MASS","randomForest","DiscriMiner"
 
-# Approach : 
 ## Data Visualization:
+Tools used: Tableau,ggplot2
+
+Following are some of the plots that helped selecting features:
+
+![timetosctivevscountry](https://raw.githubusercontent.com/TrueCoder1/Airbnb-New-User-Pred/master/plots/Time%20To%20Active%20vs%20Country%20Destination.png)
+![FirstActivevsUsers](https://raw.githubusercontent.com/TrueCoder1/Airbnb-New-User-Pred/master/plots/First%20Active%20Year%20vs%20Users.png)
+![AgevsGender](https://raw.githubusercontent.com/TrueCoder1/Airbnb-New-User-Pred/master/plots/Age%20vs%20Gender.png)
+![signupmethod](https://raw.githubusercontent.com/TrueCoder1/Airbnb-New-User-Pred/master/plots/Signup_method.png)
+![genderdist](https://raw.githubusercontent.com/TrueCoder1/Airbnb-New-User-Pred/master/plots/Gender.png)
 
 ## Data Cleaning:
 
