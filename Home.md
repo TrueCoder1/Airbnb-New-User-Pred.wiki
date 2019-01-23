@@ -21,6 +21,10 @@ Following are some of the plots that helped selecting features:
 ![genderdist](https://raw.githubusercontent.com/TrueCoder1/Airbnb-New-User-Pred/master/plots/Gender.png)
 
 ## Data Cleaning:
+Tools used: dplyr, lubridate
+
+* Removed fields _first_active_time_, and _data_account_created_ and created new feature _time_for_active_
+* Modified _Age_ column into _Age_Bucket_ columns by adding age into buckets of 5 years based on plots.
 
 ## Feature Engineering
 
