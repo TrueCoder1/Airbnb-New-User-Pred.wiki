@@ -29,7 +29,7 @@ Tools used: dplyr, lubridate
 
 ## Algorithms:
 
-###XGBOOST ALGORITHM
+### XGBOOST ALGORITHM
 
 library used: xgboost
 
@@ -49,7 +49,7 @@ We were committed to using boosted-tree based methods for a few reasons:
 
 ![xgboost](https://raw.githubusercontent.com/TrueCoder1/Airbnb-New-User-Pred/master/plots/xgb.png)
 
-###Logistic Regression
+### Logistic Regression
 
 Logistic Regression:
 
@@ -61,6 +61,7 @@ function used: glm
 
 
 ## Evaluation:
+libraries used: gains,
 
 ###Multiclass classification:
 
